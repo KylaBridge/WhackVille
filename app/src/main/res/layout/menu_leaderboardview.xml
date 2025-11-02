@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LeaderboardView">
+
+    <ImageView
+        android:src="@drawable/instructionbg"
+        android:id="@+id/backgroundGif"
+        android:scaleType="fitXY"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"/>
+
+<!--    <ImageView-->
+<!--        android:id="@+id/deleteDataButton"-->
+<!--        android:layout_width="46dp"-->
+<!--        android:layout_height="43dp"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.945"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.023"-->
+<!--        app:srcCompat="@drawable/deletedatabutton"-->
+<!--        app:tint="#F9F5F6" />-->
+
+    <ImageView
+        android:id="@+id/backButton"
+        android:layout_width="46dp"
+        android:layout_height="43dp"
+        android:onClick="goToMenuPage"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.043"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.023"
+        app:srcCompat="@drawable/backbutton" />
+
+    <ImageView
+        android:id="@+id/startButton"
+        android:layout_width="260dp"
+        android:layout_height="80dp"
+        android:onClick="goToDifficultyPage"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.886"
+        app:srcCompat="@drawable/startbutton" />
+
+
+    <!-- ScrollView for displaying leaderboard -->
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:paddingLeft="5dp"
+        android:paddingTop="100dp"
+        android:paddingRight="2dp"
+        android:paddingBottom="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/backgroundGif">
+
+        <ImageView
+            android:id="@+id/easyLeaderboardButton"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            app:srcCompat="@drawable/easybutton" />
+
+        <ImageView
+            android:id="@+id/mediumLeaderboardButton"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            app:srcCompat="@drawable/mediumbutton" />
+
+        <ImageView
+            android:id="@+id/hardLeaderboardButton"
+            android:layout_width="115dp"
+            android:layout_height="50dp"
+            app:srcCompat="@drawable/hardbutton" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="190dp"
+        android:layout_marginBottom="200dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp">
+
+        <LinearLayout
+            android:id="@+id/scrollContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- This LinearLayout will be populated dynamically with leaderboard items -->
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

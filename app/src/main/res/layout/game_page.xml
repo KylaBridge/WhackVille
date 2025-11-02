@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".GamePage">
+
+    <!-- Background Image View -->
+    <ImageView
+        android:id="@+id/background_image_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <!-- Wooden Board -->
+    <ImageView
+        android:id="@+id/woodenboard"
+        android:layout_width="0dp"
+        android:layout_height="150dp"
+        android:src="@drawable/woodenboard"
+        android:scaleType="fitXY"
+        app:layout_constraintTop_toBottomOf="@id/whackvilletitle"
+        app:layout_constraintStart_toStartOf="@id/whackvilletitle"
+        app:layout_constraintEnd_toEndOf="@id/whackvilletitle"
+        android:elevation="0dp" /> <!-- Ensure it's behind other components -->
+
+    <ImageView
+        android:id="@+id/whackvilletitle"
+        android:layout_width="wrap_content"
+        android:layout_height="65dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/whackvilletitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/difficultyTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/orbitron"
+        android:text="Difficulty:"
+        android:textColor="@color/medium_color"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/woodenboard"
+        app:layout_constraintTop_toBottomOf="@+id/whackvilletitle" />
+
+    <TextView
+        android:id="@+id/score_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score:0"
+        android:textSize="17sp"
+        android:textColor="@color/medium_color"
+        android:fontFamily="@font/orbitron"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/woodenboard"
+        app:layout_constraintTop_toBottomOf="@+id/difficultyTextView"
+        android:layout_marginTop="26dp"
+        android:layout_marginStart="25dp"/>
+
+
+    <TextView
+        android:id="@+id/time_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="190dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="8dp"
+        android:fontFamily="@font/orbitron"
+        android:text="Time:"
+        android:textColor="@color/medium_color"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/woodenboard"
+        app:layout_constraintHorizontal_bias="0.3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/hearts_container" />
+
+    <!-- Container for hearts -->
+    <RelativeLayout
+        android:id="@+id/hearts_container"
+        android:layout_width="115dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="195dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintEnd_toEndOf="@+id/woodenboard"
+        app:layout_constraintStart_toStartOf="@+id/woodenboard"
+        app:layout_constraintTop_toBottomOf="@+id/whackvilletitle">
+
+        <!-- ImageViews for hearts -->
+        <ImageView
+            android:id="@+id/heart1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:contentDescription="1heartRemaining"
+            android:src="@drawable/oneheart"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/heart2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="2heartRemaining"
+            android:src="@drawable/twohearts"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/heart3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="3heartRemaining"
+            android:src="@drawable/threehearts"
+            android:visibility="invisible" />
+
+        <ImageView
+            android:id="@+id/emptyHearts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="-3dp"
+            android:contentDescription="empty Hearts"
+            android:src="@drawable/emptyhearts"
+            android:visibility="invisible" />
+
+    </RelativeLayout>
+
+
+    <ImageView
+        android:id="@+id/startButton"
+        android:layout_width="0dp"
+        android:layout_height="71dp"
+        android:layout_marginStart="100sp"
+        android:layout_marginTop="150dp"
+        android:layout_marginEnd="100sp"
+        android:src="@drawable/startbutton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/whackvilletitle" />
+
+
+    <!-- Mole Image View -->
+    <ImageView
+        android:id="@+id/mole_image_view"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginLeft="-200dp"
+        android:layout_marginTop="-200dp"
+        android:onClick="onMoleClick"
+        android:visibility="invisible"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginBottom="30dp"
+        android:columnCount="3"
+        android:rowCount="3"
+        app:layout_constraintBottom_toBottomOf="@+id/background_image_view"
+        app:layout_constraintEnd_toEndOf="@+id/background_image_view"
+        app:layout_constraintStart_toStartOf="@+id/background_image_view"
+        app:layout_constraintTop_toBottomOf="@+id/startButton"
+        app:layout_constraintVertical_bias="0.24000001">
+
+        <!-- ImageView elements for Holes -->
+        <ImageView
+            android:id="@+id/iv_hole_1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+
+        <ImageView
+            android:id="@+id/iv_hole_2"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_3"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_4"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_5"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_6"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_7"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_8"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+        <ImageView
+            android:id="@+id/iv_hole_9"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:visibility="visible" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

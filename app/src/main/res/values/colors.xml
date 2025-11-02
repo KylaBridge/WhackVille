@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="selected">#1F2544</color>
+    <color name="unselected">#FFD0EC</color>
+    <color name="easy_color">#99BC85</color>
+    <color name="medium_color">#FFC47E</color>
+    <color name="hard_color">#FF6868</color>
+    <color name="button_color_yellow">#AA9863</color>
+    <color name="button_color_green">#FF009688</color>
+    <color name="button_color_orange">#FFBC6347</color>
+    <color name="dialog_box">#C6B277</color>
+
+</resources>
+

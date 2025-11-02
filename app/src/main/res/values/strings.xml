@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">WhackVille</string>
+
+    <string name="aboutus">
+        We are a group of students from the National University-Manila, pursuing our Bachelor of Science in Information Technology (BSIT) degree with specializations in Mobile and Web Applications (MWA) and Multimedia Arts and Animation (MAA). As part of our partial fulfillment in Application Development and Emerging Technologies (CTAPDEVL), we collaborated to create an innovative game application. With, our diverse backgrounds and expertise in technology and multimedia arts, we were able to develop a captivating and engaging gaming experience. Together, we are passionate about pushing the boundaries of technology and creativity to deliver a high-quality Android application.
+    </string>
+
+        <string name="instruction">
+        In this game, you will be playing a whack game. Your aim is to gather points as much as possible by whacking/tapping the characters that randomly emerge from various holes. \n\nHere\'s how to play:
+        \n\nTap to Whack: Characters will randomly emerge from various holes on the screen. Tap on them quickly to whack them before they disappear.
+        \n\nBeware of the Impostor: Among the characters, there is an impostor hidden. If you accidentally tap the impostor character, you\'ll lose a life.
+            \n\nHint: Evil looking ones are dangerous, normal looking ones are safe to whack.
+        \n\nSelect Your Difficulty: Choose from easy to hard mode at the start of the game.
+        \nEasy mode: Characters appear at a slower pace, suitable for beginners or casual players.
+        \nHard mode: Characters appear faster, testing the reflexes and precision of seasoned players.
+        \n\nChoose Your Character: You have the option to whack three distinct characters: chicks, bunnies, and clowns. Each character comes with its own unique animations and sounds.
+        \n\nGoal: Whack as many characters as possible without tapping the impostor to earn a high score. The game ends when you lose all your 3 lives.
+        \n\nGet ready to test your reflexes, choose your favorite character, and whack your way to the top of the leaderboard in WhackVille! Have a whacking good time!
+
+    </string>
+
+</resources>

@@ -1,0 +1,109 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CharacterSelectPage">
+
+    <ImageView
+        android:id="@+id/backgroundGif"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/characterselectbg"
+        tools:layout_editor_absoluteX="-30dp"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <ImageView
+        android:id="@+id/backButton"
+        android:layout_width="69dp"
+        android:layout_height="52dp"
+        android:onClick="goToDifficulty"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.061"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.042"
+        app:srcCompat="@drawable/backbutton" />
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/chickButton"
+        android:layout_width="320dp"
+        android:layout_height="105dp"
+        android:background="@drawable/btn_effect"
+        android:onClick="goToGamePage"
+        android:padding="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.516"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/circular"
+        app:srcCompat="@drawable/chickgif"
+        app:strokeColor="@color/white"
+        app:strokeWidth="5dp" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/clownButton"
+        style="?android:borderlessButtonStyle"
+        android:layout_width="320dp"
+        android:layout_height="105dp"
+        android:onClick="goToGamePage"
+        android:padding="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.516"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.861"
+        app:shapeAppearanceOverlay="@style/circular"
+        app:srcCompat="@drawable/clowngif"
+        app:strokeColor="@color/white"
+        app:strokeWidth="5dp" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+
+        android:id="@+id/bunnyButton"
+        style="?android:borderlessButtonStyle"
+        android:layout_width="320dp"
+        android:layout_height="105dp"
+        android:onClick="goToGamePage"
+        android:padding="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.516"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.682"
+        app:shapeAppearanceOverlay="@style/circular"
+        app:srcCompat="@drawable/bunnygif"
+        app:strokeColor="@color/white"
+        app:strokeWidth="5dp" />
+
+    <ImageView
+        android:id="@+id/whackVille"
+        android:layout_width="370dp"
+        android:layout_height="110dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.20"
+        app:srcCompat="@drawable/whackvilletitle" />
+
+    <ImageView
+        android:id="@+id/selectDifficultyText"
+        android:layout_width="318dp"
+        android:layout_height="40dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.357"
+        app:srcCompat="@drawable/selectcharactertext" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

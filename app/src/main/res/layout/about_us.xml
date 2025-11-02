@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/instructionbg"
+    tools:context=".AboutUsPage">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:scrollbars="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+
+            <ImageView
+                android:id="@+id/exitButton"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:onClick="goToMenuPage"
+                android:layout_gravity="top|end"
+                app:srcCompat="@drawable/exitbutton" />
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:background = "@drawable/nulogo"
+                android:layout_below = "@+id/exitButton"/>
+
+            <ImageView
+                android:id="@+id/aboutUsDesc"
+                android:layout_width="match_parent"
+                android:layout_height="320dp"
+                android:layout_gravity="top"
+                app:srcCompat="@drawable/aboutus" />
+
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/clark">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/clark"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="David, Eiron Clark Q."
+                    android:layout_marginTop="15dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/clark"
+                    android:text="Project Manager"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/kent">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/kent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dela Cruz, Kent Nicholas L."
+                    android:layout_marginTop="15dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/kent"
+                    android:text="Assistant Project Manager"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/kyla">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/kyla"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rosaldo, Kyla Bridget L."
+                    android:layout_marginTop="15dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/kyla"
+                    android:text="Developer"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/jessa">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/jessa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rallos, Jessa Mea L."
+                    android:layout_marginTop="15dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/jessa"
+                    android:text="Developer"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/johan">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/johan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Malacas, Johanan G."
+                    android:layout_marginTop="15dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/johan"
+                    android:text="Developer"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/deo">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/deo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mariano, Deo John Steven T."
+                    android:layout_marginTop="5dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/deo"
+                    android:text="Developer"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/anrry">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/anrry"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Manigo, Anrry James A."
+                    android:layout_marginTop="10dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/anrry"
+                    android:text="Designer"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/kate">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/kate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rosaldo, Kate Bernadette L. "
+                    android:layout_marginTop="5dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/kate"
+                    android:text="Designer"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/berna">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/berna"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Paguirigan, Bernadette M."
+                    android:layout_marginTop="5dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/berna"
+                    android:text="Documenter"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:background="@drawable/card_bg"
+                android:layout_height="100dp"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/primo">
+
+                </ImageView>
+
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/primo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roger C. Primo Jr."
+                    android:layout_marginTop="5dp"
+                    android:layout_marginStart="100dp"
+                    android:textColor="#4a4a4a"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="100dp"
+                    android:layout_below="@+id/primo"
+                    android:text="Instructor"
+                    android:textColor="#bebebe"
+                    android:textSize="14sp"
+                    android:textStyle="italic" />
+
+
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
